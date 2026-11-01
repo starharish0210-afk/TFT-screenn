@@ -1,0 +1,10 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+A1,RaspberryPi_Pico_Common_THT,1,RaspberryPi_Pico,
+C1,0805,1,10uF,
+C2,0805,1,100nF,
+J1,PinSocket_1x08_P2.54mm_Vertical,1,Conn_01x08,
+J2,PinSocket_1x04_P2.54mm_Vertical,1,AHT20,
+Q1,SOT-23,1,AO3401A,
+R1,0805,1,100R,
+R2,0805,1,10k,
+SW1,RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm,1,RotaryEncoder_Switch,
