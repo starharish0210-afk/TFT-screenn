@@ -1,14 +1,13 @@
-Ref,Part,Value,Footprint,Qty,Price (INR),Link,Notes
-U1,Raspberry Pi Pico H (headers soldered),RP2040,Module:RaspberryPi_Pico_Common_THT,1,759,https://www.amazon.in/s?k=Raspberry+Pi+Pico+H,Plugs into female headers on the board
-J1,AUTABLES 1.3in TFT 240x240 IPS ST7789 8-pin module,8-pin SPI,Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical,1,489,https://www.amazon.in/s?k=AUTABLES+1.3+Inch+TFT+LCD+Display+Module+240x240+IPS+ST7789+8-Pin,Pin order GND VCC SCK SDA RES DC CS BLK - check listing
-J2,AHT10 temp/humidity module (VIN GND SCL SDA),4-pin I2C,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,1,269,https://www.amazon.in/s?k=AHT10+Digital+Temperature+Humidity+Sensor+Module+I2C,Works with Adafruit AHTX0 library
-SW1,EC11 rotary encoder with switch 5-pin 20mm,EC11,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm,1,269,https://www.amazon.in/s?k=CentIoT+EC11+Rotary+Encoder+5+Pin+20mm,Pack of 2; A=GP14 B=GP15 SW=GP13
-Q1,AO3401A P-channel MOSFET (marked A19T),AO3401A,Package_TO_SOT_SMD:SOT-23,1,179,https://www.amazon.in/s?k=AO3401+SOT-23+P-channel+MOSFET,Pack of 10; backlight switch (LOW = on); NOT AO3400 (N-channel)
-R1,Resistor 0805,100R,Resistor_SMD:R_0805_2012Metric,1,95,https://www.amazon.in/s?k=100+ohm+0805+SMD+resistor,Pack of 50; MOSFET gate series resistor
-R2,Resistor 0805,10k,Resistor_SMD:R_0805_2012Metric,1,129,https://www.amazon.in/s?k=10k+ohm+0805+SMD+resistor,Pack of 10; gate pull-up to 3V3
-C1,Capacitor 0805,10uF,Capacitor_SMD:C_0805_2012Metric,1,185,https://www.amazon.in/s?k=10uF+0805+capacitor,Pack of 5; next to J1
-C2,Capacitor 0805,100nF,Capacitor_SMD:C_0805_2012Metric,1,105,https://www.amazon.in/s?k=100nF+0805+capacitor,Pack of 50; next to J1
-,Female/male pin header strips 2.54mm,40 pin strips,,1,99,https://www.amazon.in/s?k=2.54mm+female+header+8+pin,Break to 1x8 1x4 and 2x 1x20
-,Micro USB data cable,,,1,103,https://www.amazon.in/s?k=micro+USB+data+cable,For flashing and power
-,Encoder knob 6mm shaft,knurled,,2,196,https://www.amazon.in/dp/B09GMD7WRQ,Minimum order 2 packs of 5
-,TOTAL,,,,2877,,Approx; Amazon.in prices seen 1 Nov 2026; replace search links with product links when ordering
+Item,Qty,Supplier,Cost/item,Total Cost,link
+"Raspberry Pi Pico H (RP2040, headers soldered)",1,Raspberry Pi Store,$7.99,$7.99,https://www.amazon.in/Raspberry-Pi-Pico-Development-Applications/dp/B0GMHQHDH7/ref=sr_1_4?s=industrial&sr=1-4
+"1.3"" ST7789 240x240 IPS TFT module, 8-pin",1,AUTABLES,$5.15,$5.15,https://www.amazon.in/AUTABLES-Display-Interface-Raspberry-Electronics/dp/B0HD7S7BBF/ref=sr_1_3?s=industrial&sr=1-3
+AHT10 temperature/humidity sensor module,1,IDUINO,$2.13,$2.13,https://www.amazon.in/IDUINO-AHT10-Temperature-Measurement-Communication/dp/B0CW3VJ7NT/ref=sr_1_1?s=industrial&sr=1-1
+EC11 rotary encoder with push switch (pack of 2),1,CentIoT,$2.83,$2.83,https://www.amazon.in/CentIoT%C2%AE-Encoder-Digital-Potentiometer-Control/dp/B07THRXT4F/ref=sr_1_2?s=industrial&sr=1-2
+2.54 mm pin header strips (male/female combo),1,UNIVERSAL HUB Store,$1.04,$1.04,https://www.amazon.in/UNIVERSAL-HUB-2-54mm-Female-Connector/dp/B0DNMD4THF/ref=sr_1_2?s=industrial&sr=1-2
+"PCB x5 (JLCPCB, blue, 1.6 mm, HASL)",1,JLCPCB,$3.89,$3.89,https://cart.jlcpcb.com/shopcart/cart/
+AO3401A MOSFET,1,Wizzo Store,$1.89,$1.89,https://www.amazon.in/Wizzo-P-Channel-Package-Electronic-Component/dp/B0H3ZPW5VR/ref=sr_1_1?s=industrial&sr=1-1
+100 ohm resistor,1,elemart,$2.20,$2.20,https://www.amazon.in/100-Ohm-Resistor-0805-SMD/dp/B0HKWGG1SH/ref=sr_1_53?sr=8-53
+10k resistor,1,Generic Store,$1.36,$1.36,https://www.amazon.in/0805-Resistors-Original-Tolerance-High-Precision/dp/B0DVGSNL3X/ref=sr_1_6?sr=8-6
+10 µF capacitor,1,Generic Store,$2.20,$2.20,https://www.amazon.in/Multi-Layer-Capacitors-Original-Electronics-Projects/dp/B0DRK7WTJG/ref=sr_1_42?sr=8-42
+100 nF capacitor,1,Generic Store,$1.11,$1.11,https://www.amazon.in/Multi-Layer-Capacitors-Original-Electronics-Projects/dp/B0DRK7WTJG/ref=sr_1_42?sr=8-42
+Estimated total shipping,1,,,$0.00,
