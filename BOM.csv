@@ -1,13 +1,13 @@
-Ref,Part,Value,Footprint,Qty,Unit price (USD),Vendor,Link,Notes
-U1,Raspberry Pi Pico H (RP2040 headers soldered),RP2040,Module:RaspberryPi_Pico_Common_THT,1,7.99,Raspberry Pi Store,PASTE_LINK,Plugs into female headers on the board
-J1,"1.3in ST7789 240x240 IPS TFT module 8-pin",8-pin SPI,Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical,1,5.15,AUTABLES,PASTE_LINK,Pin order GND VCC SCK SDA RES DC CS BLK
-J2,AHT10 temperature/humidity sensor module,4-pin I2C,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,1,2.13,IDUINO,PASTE_LINK,Pin order VIN GND SCL SDA
-SW1,EC11 rotary encoder with push switch (pack of 2),EC11,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm,1,2.83,CentIoT,PASTE_LINK,A=GP14 B=GP15 SW=GP13
-Q1,AO3401A P-channel MOSFET SOT-23 (10 pcs),AO3401A,Package_TO_SOT_SMD:SOT-23,1,1.89,Wizzo Store,PASTE_LINK,Backlight switch (LOW = on)
-R1,100 ohm 0805 SMD resistor,100R,Resistor_SMD:R_0805_2012Metric,1,2.20,elemart,PASTE_LINK,MOSFET gate series resistor
-R2,10k 0805 SMD resistors (pack of 10),10k,Resistor_SMD:R_0805_2012Metric,1,1.36,Generic Store,PASTE_LINK,Gate pull-up to 3V3
-C1,10uF 25V 0805 SMD ceramic capacitor,10uF,Capacitor_SMD:C_0805_2012Metric,1,2.20,Generic Store,PASTE_LINK,Next to J1
-C2,100nF 0805 SMD capacitor,100nF,Capacitor_SMD:C_0805_2012Metric,1,1.11,Generic Store,PASTE_LINK,Next to J1
-,2.54mm pin header strips (male/female combo),,,1,1.04,UNIVERSAL HUB Store,PASTE_LINK,Sockets for Pico/screen/sensor
-,PCB x5 (JLCPCB blue 1.6mm HASL),,,1,3.89,JLCPCB,https://jlcpcb.com,Not ordered yet
-,TOTAL,,,,31.79,,,Tax and shipping 0.00
+Item,Qty,Supplier,Cost/item,Total Cost,link
+"Raspberry Pi Pico H (RP2040, headers soldered)",1,Raspberry Pi Store,$7.99,$7.99,https://www.amazon.in/Raspberry-Pi-Pico-Development-Applications/dp/B0GMHQHDH7/ref=sr_1_4?s=industrial&sr=1-4
+"1.3"" ST7789 240x240 IPS TFT module, 8-pin",1,AUTABLES,$5.15,$5.15,https://www.amazon.in/AUTABLES-Display-Interface-Raspberry-Electronics/dp/B0HD7S7BBF/ref=sr_1_3?s=industrial&sr=1-3
+AHT10 temperature/humidity sensor module,1,IDUINO,$2.13,$2.13,https://www.amazon.in/IDUINO-AHT10-Temperature-Measurement-Communication/dp/B0CW3VJ7NT/ref=sr_1_1?s=industrial&sr=1-1
+EC11 rotary encoder with push switch (pack of 2),1,CentIoT,$2.83,$2.83,https://www.amazon.in/CentIoT%C2%AE-Encoder-Digital-Potentiometer-Control/dp/B07THRXT4F/ref=sr_1_2?s=industrial&sr=1-2
+2.54 mm pin header strips (male/female combo),1,UNIVERSAL HUB Store,$1.04,$1.04,https://www.amazon.in/UNIVERSAL-HUB-2-54mm-Female-Connector/dp/B0DNMD4THF/ref=sr_1_2?s=industrial&sr=1-2
+"PCB x5 (JLCPCB, blue, 1.6 mm, HASL)",1,JLCPCB,$3.89,$3.89,https://cart.jlcpcb.com/shopcart/cart/
+AO3401A MOSFET,1,Wizzo Store,$1.89,$1.89,https://www.amazon.in/Wizzo-P-Channel-Package-Electronic-Component/dp/B0H3ZPW5VR/ref=sr_1_1?s=industrial&sr=1-1
+100 ohm resistor,1,elemart,$2.20,$2.20,https://www.amazon.in/100-Ohm-Resistor-0805-SMD/dp/B0HKWGG1SH/ref=sr_1_53?sr=8-53
+10k resistor,1,Generic Store,$1.36,$1.36,https://www.amazon.in/0805-Resistors-Original-Tolerance-High-Precision/dp/B0DVGSNL3X/ref=sr_1_6?sr=8-6
+10 µF capacitor,1,Generic Store,$2.20,$2.20,https://www.amazon.in/Multi-Layer-Capacitors-Original-Electronics-Projects/dp/B0DRK7WTJG/ref=sr_1_42?sr=8-42
+100 nF capacitor,1,Generic Store,$1.11,$1.11,https://www.amazon.in/Capacitor-Original-Tolerance-Surface-Mount-Multilayer/dp/B0DRDDJ97X/ref=sr_1_24?sr=8-24
+Estimated total shipping,1,,,$0.00,
